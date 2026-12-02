@@ -1,0 +1,17 @@
+body {
+    background-color: #f2f4f8;
+}
+
+.mensaje {
+    min-height: 24px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.valido {
+    color: #198754;
+}
+
+.invalido {
+    color: #dc3545;
+}

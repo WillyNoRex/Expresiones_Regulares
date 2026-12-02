@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probador de expresiones regulares</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="bg-dark text-white text-center py-4">
+        <h1>Expresiones regulares en JavaScript</h1>
+    </header>
+
+    <main class="container my-4">
+        <div class="row g-4">
+            <div class="col-12 col-lg-6">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h2 class="h4 mb-0">Formulario de registro</h2>
+                    </div>
+                    <div class="card-body">
+                        <label for="nombre" class="form-label">Nombre completo</label>
+                        <input type="text" id="nombre" class="form-control" placeholder="Ana María López">
+                        <p id="msgNombre" class="mensaje"></p>
+
+                        <label for="correo" class="form-label">Correo electrónico</label>
+                        <input type="text" id="correo" class="form-control" placeholder="usuario@correo.com">
+                        <p id="msgCorreo" class="mensaje"></p>
+
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="text" id="telefono" class="form-control" placeholder="7123-4567">
+                        <p id="msgTelefono" class="mensaje"></p>
+
+                        <label for="dui" class="form-label">DUI</label>
+                        <input type="text" id="dui" class="form-control" placeholder="12345678-9">
+                        <p id="msgDui" class="mensaje"></p>
+
+                        <label for="carne" class="form-label">Carné</label>
+                        <input type="text" id="carne" class="form-control" placeholder="MP243102">
+                        <p id="msgCarne" class="mensaje"></p>
+
+                        <label for="clave" class="form-label">Contraseña</label>
+                        <input type="text" id="clave" class="form-control" placeholder="Mínimo 8, una mayúscula y un número">
+                        <p id="msgClave" class="mensaje"></p>
+
+                        <button id="btnValidar" class="btn btn-primary">Validar</button>
+                        <button id="btnLimpiar" class="btn btn-secondary">Limpiar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <div class="card">
+                    <div class="card-header bg-success text-white">
+                        <h2 class="h4 mb-0">Probador libre</h2>
+                    </div>
+                    <div class="card-body">
+                        <label for="patron" class="form-label">Expresión regular</label>
+                        <input type="text" id="patron" class="form-control" placeholder="\d{3}">
+
+                        <label for="banderas" class="form-label mt-3">Banderas (g, i, m)</label>
+                        <input type="text" id="banderas" class="form-control" placeholder="gi">
+
+                        <label for="texto" class="form-label mt-3">Texto de prueba</label>
+                        <textarea id="texto" class="form-control" rows="5" placeholder="Escribe aquí el texto"></textarea>
+
+                        <button id="btnProbar" class="btn btn-success mt-3">Probar</button>
+
+                        <p id="resultado" class="mt-3 mb-1 fw-bold"></p>
+                        <p id="coincidencias" class="mb-0"></p>
+                    </div>
+                </div>
+
+                <div class="card mt-4">
+                    <div class="card-header bg-dark text-white">
+                        <h2 class="h4 mb-0">Símbolos más usados</h2>
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-sm mb-0">
+                            <tr><td><code>\d</code></td><td>un dígito</td></tr>
+                            <tr><td><code>\w</code></td><td>letra, número o guion bajo</td></tr>
+                            <tr><td><code>\s</code></td><td>espacio en blanco</td></tr>
+                            <tr><td><code>.</code></td><td>cualquier carácter</td></tr>
+                            <tr><td><code>^ $</code></td><td>inicio y fin del texto</td></tr>
+                            <tr><td><code>* + ?</code></td><td>cero o más, una o más, opcional</td></tr>
+                            <tr><td><code>{n,m}</code></td><td>entre n y m veces</td></tr>
+                            <tr><td><code>[abc]</code></td><td>uno de esos caracteres</td></tr>
+                            <tr><td><code>( )</code></td><td>grupo</td></tr>
+                            <tr><td><code>|</code></td><td>o</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
